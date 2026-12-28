@@ -630,7 +630,7 @@ main .about-text:hover, main .contact-card:hover, main .contact-form:hover { tra
         <article class="card proj"><span class="tag"><svg class="icon"><use href="#i-flask"/></svg>Lab</span><h3>SIEM Deployment &amp; Alert Monitoring</h3><p>Deployed Splunk Enterprise 9.2.1 with a Universal Forwarder and wrote SPL queries to triage Windows security events and flag failed logons (Event ID 4625).</p><ul class="mini"><li>Splunk</li><li>SPL</li><li>Windows event logs</li></ul></article>
         <article class="card proj"><span class="tag"><svg class="icon"><use href="#i-flask"/></svg>Lab</span><h3>PICERL Incident Response Simulation</h3><p>Took a brute-force attack through all six PICERL phases: detected the failed logons in Splunk, disabled the targeted account with PowerShell, and wrote a timestamped incident report.</p><ul class="mini"><li>PICERL</li><li>Event ID 4625</li><li>PowerShell</li></ul></article>
         <article class="card proj"><span class="tag"><svg class="icon"><use href="#i-flask"/></svg>Lab</span><h3>Active Directory Security Audit</h3><p>Audited Active Directory on Windows Server 2022, found 3 high-risk misconfigurations, and detected a simulated brute-force attack through PowerShell event monitoring.</p><ul class="mini"><li>Active Directory</li><li>PowerShell</li><li>Windows Server 2022</li></ul></article>
-        <article class="card proj"><span class="tag"><svg class="icon"><use href="#i-flask"/></svg>Lab</span><h3>Network Traffic &amp; Vulnerability Assessment</h3><p>Found an SMB signing misconfiguration with Nmap, captured a TCP SYN flood pattern in Wireshark, and ranked 12+ OpenVAS findings by severity.</p><ul class="mini"><li>Nmap</li><li>Wireshark</li><li>OpenVAS</li></ul></article>
+        <article class="card proj"><span class="tag"><svg class="icon"><use href="#i-flask"/></svg>Lab</span><h3>Network Traffic &amp; Vulnerability Assessment</h3><p>Found SMB signing not required on a Windows host with Nmap (a relay-attack risk), captured a port scan's SYN packets in Wireshark, and set up OpenVAS on Kali to scan the Windows host.</p><ul class="mini"><li>Nmap</li><li>Wireshark</li><li>OpenVAS</li></ul></article>
         <article class="card proj"><span class="tag"><svg class="icon"><use href="#i-flask"/></svg>Lab</span><h3>Threat Intelligence Investigation</h3><p>Confirmed <span class="ioc">185.220.101[.]45</span> as a Tor exit node with 17/91 VirusTotal detections, blocked it with a PowerShell firewall rule, and wrote an IOC report.</p><ul class="mini"><li>VirusTotal</li><li>IOCs</li><li>Firewall rule</li></ul></article>
         <article class="card proj"><span class="tag tag-blue"><svg class="icon"><use href="#i-book"/></svg>Training</span><h3>Phishing Threat Investigation</h3><p>Analyzed email headers and URLs across 8+ TryHackMe phishing scenarios to identify spoofed senders and malicious links, and documented the IOCs.</p><ul class="mini"><li>Email headers</li><li>URL analysis</li><li>TryHackMe</li></ul></article>
         <article class="card proj"><span class="tag tag-violet"><svg class="icon"><use href="#i-target"/></svg>Offensive practice</span><h3>HackTheBox &amp; VulnHub Machines</h3><p>Exploited HackTheBox Blue (MS17-010), Driver (PrintNightmare), and Lame (Samba), completed VulnHub Mr. Robot, GoldenEye, and DC-1, and mapped attack paths to MITRE ATT&amp;CK.</p><ul class="mini"><li>MITRE ATT&amp;CK</li><li>Kali Linux</li><li>Exploitation</li></ul></article>
@@ -657,27 +657,27 @@ main .about-text:hover, main .contact-card:hover, main .contact-form:hover { tra
       <ol class="papers">
         <li class="card paper">
           <div class="paper-meta"><span class="tag"><svg class="icon"><use href="#i-file"/></svg>Publication</span><span class="tag tag-violet">First author</span><span class="year">2026</span></div>
-          <h3>Leakage-aware and imbalance-robust gradient boosting for intrusion detection in cyber-physical healthcare systems under adversarial AI threats</h3>
+          <h3><a href="https://doi.org/10.1038/s41598-026-70077-5" target="_blank" rel="noopener">Leakage-aware and imbalance-robust gradient boosting for intrusion detection in cyber-physical healthcare systems under adversarial AI threats</a></h3>
           <p class="authors"><b>Md Azizul Rahaman</b>, Shakhawat Hossain Refat, Wali Ahmed, Jubayer Uddin Shamim, Parves Alam, Pappu Roy, Shaon Reza, Nikosi Zuberi</p>
-          <p class="venue"><i>Scientific Reports</i>, 2026</p>
+          <p class="venue"><i>Scientific Reports</i>, vol. 16, article 36082, 2026. doi:10.1038/s41598-026-70077-5</p>
         </li>
         <li class="card paper">
           <div class="paper-meta"><span class="tag"><svg class="icon"><use href="#i-file"/></svg>Publication</span><span class="tag tag-blue">Second author</span><span class="year">2026</span></div>
           <h3><a href="https://doi.org/10.3389/frai.2026.1928858" target="_blank" rel="noopener">The dashboard says “perfect:” a systematic audit of label-free model monitoring and test-time adaptation under temporal distribution shift in network intrusion detection</a></h3>
           <p class="authors">Wali Ahmed, <b>Md Azizul Rahaman</b>, Pappu Roy, Parves Alam</p>
-          <p class="venue"><i>Frontiers in Artificial Intelligence</i>, vol. 9, 2026. doi:10.3389/frai.2026.1928858</p>
+          <p class="venue"><i>Frontiers in Artificial Intelligence</i>, vol. 9, article 1928858, 2026. doi:10.3389/frai.2026.1928858</p>
         </li>
         <li class="card paper">
           <div class="paper-meta"><span class="tag"><svg class="icon"><use href="#i-file"/></svg>Publication</span><span class="tag tag-blue">Second author</span><span class="year">2026</span></div>
           <h3><a href="https://doi.org/10.3389/frai.2026.1875321" target="_blank" rel="noopener">Machine learning approaches for phishing detection and cybersecurity awareness in digital infrastructure</a></h3>
           <p class="authors">Parves Alam, <b>Md Azizul Rahaman</b>, Jubayer Uddin Shamim, Shakhawat Hossain Refat, Wali Ahmed, Pappu Roy, Shaon Reza, Samuel Kim</p>
-          <p class="venue"><i>Frontiers in Artificial Intelligence</i>, vol. 9, 2026. doi:10.3389/frai.2026.1875321</p>
+          <p class="venue"><i>Frontiers in Artificial Intelligence</i>, vol. 9, article 1875321, 2026. doi:10.3389/frai.2026.1875321</p>
         </li>
         <li class="card paper">
           <div class="paper-meta"><span class="tag"><svg class="icon"><use href="#i-file"/></svg>Publication</span><span class="tag tag-blue">Second author</span><span class="year">2026</span></div>
-          <h3>Interpretable Deep Learning for Musculoskeletal Radiograph Classification: Optimizing CNN Architectures with Explainable Insights</h3>
-          <p class="authors">Shakhawat Hossain Refat, <b>Md Azizul Rahaman</b>, et al.</p>
-          <p class="venue">5th International Conference on Sentiment Analysis and Deep Learning (ICSADL), 2026</p>
+          <h3><a href="https://doi.org/10.1109/ICSADL67539.2026.11452107" target="_blank" rel="noopener">Interpretable Deep Learning for Musculoskeletal Radiograph Classification: Optimizing CNN Architectures with Explainable Insights</a></h3>
+          <p class="authors">Shakhawat Hossain Refat, <b>Md Azizul Rahaman</b>, Yeasin Arafat, Parves Alam, Shahriar Sultan Ramit, Md. Sadekur Rahman</p>
+          <p class="venue">2026 5th International Conference on Sentiment Analysis and Deep Learning (ICSADL), IEEE. doi:10.1109/ICSADL67539.2026.11452107</p>
         </li>
         <li class="card paper">
           <div class="paper-meta"><span class="tag"><svg class="icon"><use href="#i-file"/></svg>Publications</span><span class="year">2025</span></div>
