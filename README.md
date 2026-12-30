@@ -24,4 +24,6 @@ The site is served at azizulrahaman.com. DNS is managed at Porkbun: four `A` rec
 
 The form sends through [Web3Forms](https://web3forms.com), which emails each message to the address the access key was created with. The key in `formKey` is public by design. Replies go straight to the sender's email address.
 
-Design inspired by Khaliduzzaman Mredul's portfolio.
+## Copyright
+
+© 2026 Md Azizul Rahaman. All rights reserved. The text, write-ups and graphics on this site may not be copied or reused without my permission.
