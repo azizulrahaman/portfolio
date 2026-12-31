@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Azizul Rahaman: Security+ certified SOC analyst in Brooklyn, NY. Splunk home lab, incident response, threat intelligence, and published research on ML-based intrusion detection.">
 <meta name="author" content="Azizul Rahaman">
 <link rel="canonical" href="https://azizulrahaman.com/">
@@ -121,7 +121,7 @@ p { text-wrap: pretty; }
 
 /* Nav */
 .nav {
-  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 30;
+  position: sticky; top: 0; z-index: 30;
   background: var(--nav-bg); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--line);
 }
@@ -378,7 +378,7 @@ main .about-text:hover, main .contact-card:hover, main .contact-form:hover { tra
 .chips li, .mini li { transition: color .2s ease, border-color .2s ease, background .2s ease; }
 .chips li:hover, .mini li:hover { color: var(--accent); border-color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); }
 .js main .section .card, .js main .section .section-title {
-  transition: opacity .6s ease var(--rd, 0s), translate .6s ease var(--rd, 0s), border-color .25s ease, box-shadow .25s ease, transform .25s ease;
+  transition: opacity .35s ease var(--rd, 0s), translate .35s ease var(--rd, 0s), border-color .25s ease, box-shadow .25s ease, transform .25s ease;
 }
 .js main .section .card:not(.in), .js main .section .section-title:not(.in) { opacity: 0; translate: 0 24px; }
 @keyframes rise { from { opacity: 0; translate: 0 18px; } }
@@ -772,10 +772,10 @@ main .about-text:hover, main .contact-card:hover, main .contact-form:hover { tra
     if ("IntersectionObserver" in window) {
       var seen = new IntersectionObserver(function (entries) {
         entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("in"); seen.unobserve(en.target); } });
-      }, { rootMargin: "0px 0px -6% 0px", threshold: 0.06 });
+      }, { rootMargin: "0px 0px 10% 0px", threshold: 0 });
       revealEls.forEach(function (el) {
         var i = el.parentElement ? Array.prototype.indexOf.call(el.parentElement.children, el) : 0;
-        el.style.setProperty("--rd", (Math.min(Math.max(i, 0), 5) * 0.07) + "s");
+        el.style.setProperty("--rd", (Math.min(Math.max(i, 0), 3) * 0.04) + "s");
         seen.observe(el);
       });
     } else {
